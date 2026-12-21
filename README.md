@@ -77,6 +77,7 @@ Maintained by practitioners, for practitioners. Every entry earns its place by b
 
 - [About-Fraud](https://about-fraud.com/) — Practitioner community and vendor landscape for anti-fraud.
 - [Journal of Online Trust and Safety](https://tsjournal.org/) — Peer-reviewed research on online abuse and platform integrity.
+- [velma-synthetic-voice-call-screening](https://github.com/modulate-ai/velma-synthetic-voice-call-screening) — Python reference service that screens live Twilio calls for AI-generated and cloned voices and routes each call to allow, review, or block.
 
 ## Contributing
 
