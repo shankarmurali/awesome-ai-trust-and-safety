@@ -77,6 +77,7 @@ Maintained by practitioners, for practitioners. Every entry earns its place by b
 
 - [About-Fraud](https://about-fraud.com/) — Practitioner community and vendor landscape for anti-fraud.
 - [Journal of Online Trust and Safety](https://tsjournal.org/) — Peer-reviewed research on online abuse and platform integrity.
+- [deepfake-detection-starter](https://github.com/modulate-ai/deepfake-detection-starter) — Next.js starter that sends audio to a synthetic voice detection API and shows per-segment verdicts, a base for screening calls for AI-generated voices.
 
 ## Contributing
 
