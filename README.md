@@ -40,6 +40,7 @@ Maintained by practitioners, for practitioners. Every entry earns its place by b
 - [promptfoo](https://github.com/promptfoo/promptfoo) — Test and red-team LLM apps with declarative evals.
 - [NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails) — Programmable guardrails for LLM applications.
 - [LLM Guard](https://github.com/protectai/llm-guard) — Input/output scanning toolkit for LLM interactions.
+- [Squid shadow AI discovery](https://github.com/neomundi-io/neomundi-integrations/tree/main/integrations/squid) — Classifies destination domains in existing proxy logs so a defender can review AI-service access against local policy.
 
 ## Threat Intel & Abuse Data Feeds
 
